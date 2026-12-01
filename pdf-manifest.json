@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "books": [
     {
       "id": "artificial-intelligence-de-l-id-e-l-application-fr",
@@ -314,7 +314,7 @@
       "title": "Démographie de l’Afrique subsaharienne",
       "lang": "fr",
       "type": "livre",
-      "category": "geopolitique",
+      "category": "geopolitique-politique",
       "url": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/260524-Demographie_Afrique_Subsaharienne.pdf",
       "author": "Marc Morell",
       "year": "2026",
@@ -622,7 +622,7 @@
       "title": "La Guerre en Ukraine",
       "lang": "fr",
       "type": "livre",
-      "category": "geopolitique",
+      "category": "geopolitique-politique",
       "url": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/TEXTES/261030-La-guerre-en-Ukraine-Marc-Morell-FR.pdf",
       "author": "Marc Morell",
       "year": "2026",
@@ -633,7 +633,7 @@
       "title": "The War in Ukraine",
       "lang": "en",
       "type": "livre",
-      "category": "geopolitique",
+      "category": "geopolitique-politique",
       "url": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/TEXTES/261029-The-war-in-Ukraine-with-cover-EN.pdf",
       "author": "Marc Morell",
       "year": "2026",
@@ -851,7 +851,7 @@
       "title": "Војната во Украина",
       "lang": "mk",
       "type": "livre",
-      "category": "geopolitique",
+      "category": "geopolitique-politique",
       "url": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/TEXTES/271127-vojnata-vo-Ukraina-MK-marc-morell.pdf",
       "author": "Marc Morell",
       "year": "2026",
@@ -862,7 +862,7 @@
       "title": "Le bilan de l'État sous la présidence d'Emmanuel Macron (2017-2026)",
       "lang": "fr",
       "type": "livre",
-      "category": "geopolitique",
+      "category": "geopolitique-politique",
       "url": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/TEXTES/261201-Bilan-Etat-Macron-2017-2026-marc-morell.pdf",
       "author": "Marc Morell",
       "year": "2026",
@@ -878,8 +878,8 @@
     "algerie",
     "antilles",
     "navigation",
-    "geopolitique",
     "litterature",
-    "intelligence-artificielle"
+    "intelligence-artificielle",
+    "geopolitique-politique"
   ]
 }
