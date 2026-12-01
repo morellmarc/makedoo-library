@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated": "2026-11-13",
+  "updated": "2026-12-01",
   "tracks": [
     {
       "id": "bibliography--mk",
@@ -154,6 +154,16 @@
       "author": "Guy de Maupassant",
       "year": "1880",
       "description": "Dans \"Boule de suif\", Maupassant dénonce l'hypocrisie sociale, l'égoïsme et les préjugés : la femme jugée \"immorale\" se montre plus généreuse et plus digne que les personnes dites respectables."
+    },
+    {
+      "id": "geopolitique-le-bilan-de-l-etat-sous-la-presidence-d-emmanuel-macron-2017-2026-fr",
+      "title": "Le bilan de l'État sous la présidence d'Emmanuel Macron (2017-2026)",
+      "lang": "fr",
+      "type": "livre",
+      "category": "geopolitique",
+      "url": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/AUDIOS/261201-Bilan-regalien-Macron-2017-2026-audio.mp3",
+      "author": "Marc Morell",
+      "year": "2026"
     }
   ],
   "categories": [
