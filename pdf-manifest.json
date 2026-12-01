@@ -867,6 +867,16 @@
       "author": "Marc Morell",
       "year": "2026",
       "description": "Nous entrons dans une période électorale pour la présidence de la république française. Les candidats semblent se bousculer et, qu’ils soient issus du “macronisme” ou non, la question du bilan d’Emmanuel Macron devrait être abordée par chacun d’entre eux, ne serait-ce que pour mettre en perspective leurs propositions. \nJ’ai demandé à Claude AI de rédiger un ouvrage sur le bilan des quinquennats du président sortant qui puisse être considéré comme documenté et sincère."
+    },
+    {
+      "id": "litterature-voyage-au-bout-de-la-nuit-fr",
+      "title": "Voyage au bout de la nuit",
+      "lang": "fr",
+      "type": "livre",
+      "category": "litterature",
+      "url": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/TEXTES/1932-celine-voyage-au-bout-de-la-nuit.pdf",
+      "author": "Céline",
+      "year": "1932"
     }
   ],
   "categories": [
