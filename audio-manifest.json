@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated": "2026-12-01",
+  "updated": "2026-12-06",
   "tracks": [
     {
       "id": "bibliography--mk",
@@ -10,7 +10,8 @@
       "url": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/260621-PEA-MK-Audio.mp3",
       "type": "livre",
       "author": "Marc Morell",
-      "year": "2026"
+      "year": "2026",
+      "syncUrl": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/261206-PEA-MK_reperes.JSON"
     },
     {
       "id": "bibliography-piloter-en-afrique-fr",
