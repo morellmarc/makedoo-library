@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "tracks": [
     {
       "id": "bibliography--mk",
@@ -18,10 +18,11 @@
       "title": "Piloter en Afrique",
       "lang": "fr",
       "category": "biography",
-      "url": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/260413-piloter%20en%20afrique-marc-morell-mono.mp3",
+      "url": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/AUDIOS/261206-piloter-en-afrique-FR.mp3",
       "type": "livre",
       "author": "Marc Morell",
-      "year": "2026"
+      "year": "2026",
+      "syncUrl": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/AUDIOS/261206-piloter-en-afrique-FR.json"
     },
     {
       "id": "makedoo-presentatio-makedoo-mk-presentation-mk",
