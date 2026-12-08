@@ -888,6 +888,18 @@
       "url": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/TEXTES/1791-Voyage-de-La-Perouse-autour-du-Monde.pdf",
       "author": "Louis-Antoine Milet-Mureau",
       "year": "1791"
+    },
+    {
+      "id": "loisirs-harmonica-chromatique-jazz-fr",
+      "title": "Harmonica chromatique & Jazz",
+      "lang": "fr",
+      "type": "livre",
+      "category": "loisirs",
+      "url": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/TEXTES/261208-Harmonica-Chromatique-Jazz-2e-edition-couverture.pdf",
+      "author": "Marc Morell",
+      "year": "2026",
+      "description": "Conçu spécialement pour les adultes autodidactes, cet ouvrage vous accompagne pas à pas, de la découverte de l’instrument jusqu’aux premières improvisations jazz, sans nécessiter de connaissances musicales approfondies au départ.",
+      "amazon": "https://www.amazon.fr/dp/B0HTKHQMFZ"
     }
   ],
   "categories": [
@@ -901,6 +913,7 @@
     "navigation",
     "litterature",
     "intelligence-artificielle",
-    "geopolitique-politique"
+    "geopolitique-politique",
+    "loisirs"
   ]
 }
