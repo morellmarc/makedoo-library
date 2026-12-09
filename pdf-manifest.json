@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "books": [
     {
       "id": "artificial-intelligence-de-l-id-e-l-application-fr",
@@ -900,6 +900,17 @@
       "year": "2026",
       "description": "Conçu spécialement pour les adultes autodidactes, cet ouvrage vous accompagne pas à pas, de la découverte de l’instrument jusqu’aux premières improvisations jazz, sans nécessiter de connaissances musicales approfondies au départ.",
       "amazon": "https://www.amazon.fr/dp/B0HTKHQMFZ"
+    },
+    {
+      "id": "geopolitique-politique-l-europe-face-a-son-declin---1990-2050-fr",
+      "title": "L'Europe face à son déclin - 1990-2050",
+      "lang": "fr",
+      "type": "livre",
+      "category": "geopolitique-politique",
+      "url": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/TEXTES/261208-LEurope-face-a-son-declin-couverture.pdf",
+      "author": "Marc Morell",
+      "year": "2026",
+      "description": "Un diagnostic sans complaisance, mais sans fatalisme\n\nLe recul relatif de l'Europe ne signifie pas nécessairement son appauvrissement. Le véritable danger réside dans la perte progressive de sa capacité à décider, à produire, à innover et à assurer sa propre sécurité.\n\nL'auteur examine les conditions d'un sursaut européen et développe une réflexion sur les mécanismes de coopération qui permettraient de concilier souveraineté nationale et efficacité collective."
     }
   ],
   "categories": [
