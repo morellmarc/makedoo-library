@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated": "2026-12-07",
+  "updated": "2026-12-09",
   "tracks": [
     {
       "id": "bibliography--mk",
@@ -166,6 +166,16 @@
       "url": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/AUDIOS/261201-Bilan-regalien-Macron-2017-2026-audio.mp3",
       "author": "Marc Morell",
       "year": "2026"
+    },
+    {
+      "id": "litterature-terre-des-hommes-fr",
+      "title": "Terre des Hommes",
+      "lang": "fr",
+      "type": "livre",
+      "category": "litterature",
+      "url": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/AUDIOS/1939-terre-des-hommes-saint-exupery.mp3",
+      "author": "Antoine de Saint-Exupéry",
+      "year": "1939"
     }
   ],
   "categories": [
