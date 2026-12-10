@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "books": [
     {
       "id": "artificial-intelligence-de-l-id-e-l-application-fr",
@@ -912,6 +912,17 @@
       "year": "2026",
       "description": "Un diagnostic sans complaisance, mais sans fatalisme\n\nLe recul relatif de l'Europe ne signifie pas nécessairement son appauvrissement. Le véritable danger réside dans la perte progressive de sa capacité à décider, à produire, à innover et à assurer sa propre sécurité.\n\nL'auteur examine les conditions d'un sursaut européen et développe une réflexion sur les mécanismes de coopération qui permettraient de concilier souveraineté nationale et efficacité collective.",
       "amazon": "https://www.amazon.fr/-/fr/dp/B0HVB56CST"
+    },
+    {
+      "id": "geopolitique-politique-l-union-europeenne-face-a-la-federation-de-russie-fr",
+      "title": "L'Union européenne face à la Fédération de Russie",
+      "lang": "fr",
+      "type": "livre",
+      "category": "geopolitique-politique",
+      "url": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/TEXTES/261210-L-Union-europeenne-face-a-la-Federation-de%20Russie-couverture-marc-morell.pdf",
+      "author": "Marc Morell",
+      "year": "2026",
+      "description": "S'appuyant sur de nombreuses sources ouvertes, cet ouvrage propose une analyse comparative des potentiels économiques, démographiques, industriels, militaires et nucléaires de la Fédération de Russie, de l'Union européenne et du Royaume-Uni.\n\nÀ travers onze scénarios prospectifs à l'horizon 2035, il examine les conséquences humaines, économiques et politiques des différentes orientations stratégiques possibles. Il confronte également les intentions de Moscou aux préoccupations légitimes de l'Ukraine, de la Pologne, de la Finlande et des États baltes.\n\nAu-delà de l'alternative entre confrontation et négociation, l'auteur explore les conditions d'une troisième voie : celle d'une dissuasion crédible, d'un renforcement des capacités de défense et de la construction progressive d'une architecture de sécurité mutuelle, fondée sur la souveraineté des États, la réciprocité et la vérification des engagements.\n\nNi plaidoyer pour le désarmement unilatéral ni appel à une confrontation inéluctable, cet ouvrage invite à repenser les fondements de la sécurité européenne."
     }
   ],
   "categories": [
