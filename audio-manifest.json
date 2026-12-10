@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "tracks": [
     {
       "id": "bibliography--mk",
@@ -195,6 +195,16 @@
       "category": "algerie",
       "url": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/AUDIOS/261209-algerie-francaise-alain-avelin.mp3",
       "author": "Alain Avelin",
+      "year": "2026"
+    },
+    {
+      "id": "geopolitique-l-union-europeenne-face-a-la-federation-de-russie-fr",
+      "title": "L'Union européenne face à la Fédération de Russie",
+      "lang": "fr",
+      "type": "livre",
+      "category": "geopolitique",
+      "url": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/AUDIOS/261210-ue-russie-marc-morell.mp3",
+      "author": "Marc Morell",
       "year": "2026"
     }
   ],
