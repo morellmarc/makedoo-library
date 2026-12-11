@@ -4,7 +4,8 @@
   "categories": [
     "hasard",
     "logique",
-    "memoire"
+    "memoire",
+    "langue"
   ],
   "games": [
     {
@@ -41,6 +42,15 @@
       "category": "memoire",
       "playUrl": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/JEUX/Memory.html",
       "downloadUrl": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/JEUX/Memory.html",
+      "thumbUrl": ""
+    },
+    {
+      "id": "langue-taquin-fr",
+      "title": "Taquin",
+      "lang": "fr",
+      "category": "langue",
+      "playUrl": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/JEUX/Taquin.html",
+      "downloadUrl": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/JEUX/Taquin.html",
       "thumbUrl": ""
     }
   ]
