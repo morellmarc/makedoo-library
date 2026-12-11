@@ -2,7 +2,8 @@
   "version": "1.0",
   "updated": "2026-12-11",
   "categories": [
-    "hasard"
+    "hasard",
+    "logique"
   ],
   "games": [
     {
@@ -11,6 +12,15 @@
       "lang": "fr",
       "category": "hasard",
       "playUrl": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/JEUX/Loterie.html",
+      "downloadUrl": "",
+      "thumbUrl": ""
+    },
+    {
+      "id": "logique-neuron-fr",
+      "title": "Neuron",
+      "lang": "fr",
+      "category": "logique",
+      "playUrl": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/JEUX/Neuron.html",
       "downloadUrl": "",
       "thumbUrl": ""
     }
