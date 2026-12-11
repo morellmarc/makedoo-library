@@ -5,7 +5,8 @@
     "hasard",
     "logique",
     "memoire",
-    "langue"
+    "langue",
+    "langues"
   ],
   "games": [
     {
@@ -51,6 +52,15 @@
       "category": "langue",
       "playUrl": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/JEUX/Taquin.html",
       "downloadUrl": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/JEUX/Taquin.html",
+      "thumbUrl": ""
+    },
+    {
+      "id": "langues-mots-fr",
+      "title": "Mots",
+      "lang": "fr",
+      "category": "langues",
+      "playUrl": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/JEUX/Mots.html",
+      "downloadUrl": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/JEUX/Mots.html",
       "thumbUrl": ""
     }
   ]
