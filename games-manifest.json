@@ -1,0 +1,18 @@
+{
+  "version": "1.0",
+  "updated": "2026-12-11",
+  "categories": [
+    "hasard"
+  ],
+  "games": [
+    {
+      "id": "hasard-loterie-fr",
+      "title": "Loterie",
+      "lang": "fr",
+      "category": "hasard",
+      "playUrl": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/JEUX/Loterie.html",
+      "downloadUrl": "",
+      "thumbUrl": ""
+    }
+  ]
+}
