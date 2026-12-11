@@ -3,7 +3,8 @@
   "updated": "2026-12-11",
   "categories": [
     "hasard",
-    "logique"
+    "logique",
+    "memoire"
   ],
   "games": [
     {
@@ -31,6 +32,15 @@
       "category": "logique",
       "playUrl": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/JEUX/Logica.html",
       "downloadUrl": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/JEUX/Logica.html",
+      "thumbUrl": ""
+    },
+    {
+      "id": "memoire-memory-fr",
+      "title": "Memory",
+      "lang": "fr",
+      "category": "memoire",
+      "playUrl": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/JEUX/Memory.html",
+      "downloadUrl": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/JEUX/Memory.html",
       "thumbUrl": ""
     }
   ]
