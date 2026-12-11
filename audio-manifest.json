@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "tracks": [
     {
       "id": "bibliography--mk",
@@ -186,16 +186,6 @@
       "url": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/AUDIOS/261209-2018-sous-la-robe-la-femme-danielle-saada.m4a",
       "author": "Danielle Saada",
       "year": "2018"
-    },
-    {
-      "id": "algerie-algerie-francaise-fr",
-      "title": "Algérie Française - Pour la vérité et la mémoire",
-      "lang": "fr",
-      "type": "livre",
-      "category": "algerie",
-      "url": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/AUDIOS/261209-algerie-francaise-alain-avelin.mp3",
-      "author": "Alain Avelin",
-      "year": "2026"
     },
     {
       "id": "geopolitique-l-union-europeenne-face-a-la-federation-de-russie-fr",
