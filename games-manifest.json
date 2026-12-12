@@ -6,7 +6,8 @@
     "memoire",
     "langues",
     "loterie",
-    "pions"
+    "pions",
+    "zgames"
   ],
   "games": [
     {
@@ -115,6 +116,15 @@
       "category": "logique",
       "playUrl": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/JEUX/Mahjong.html",
       "downloadUrl": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/JEUX/Mahjong.html",
+      "thumbUrl": ""
+    },
+    {
+      "id": "zgames-fanorona-fr",
+      "title": "Fanorona",
+      "lang": "fr",
+      "category": "zgames",
+      "playUrl": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/JEUX/Fanorona.html",
+      "downloadUrl": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/JEUX/Fanorona.html",
       "thumbUrl": ""
     }
   ]
