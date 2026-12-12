@@ -5,7 +5,8 @@
     "logique",
     "memoire",
     "langues",
-    "loterie"
+    "loterie",
+    "duo"
   ],
   "games": [
     {
@@ -78,6 +79,15 @@
       "category": "langues",
       "playUrl": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/JEUX/Quiz.html",
       "downloadUrl": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/JEUX/Quiz.html",
+      "thumbUrl": ""
+    },
+    {
+      "id": "duo-quatre-fr",
+      "title": "Quatre",
+      "lang": "fr",
+      "category": "duo",
+      "playUrl": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/JEUX/Quatre.html",
+      "downloadUrl": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/JEUX/Quatre.html",
       "thumbUrl": ""
     }
   ]
