@@ -6,9 +6,9 @@
     "memoire",
     "langues",
     "loterie",
-    "pions",
     "zgames",
-    "srategy"
+    "srategy",
+    "strategie"
   ],
   "games": [
     {
@@ -87,7 +87,7 @@
       "id": "duo-quatre-fr",
       "title": "Quatre",
       "lang": "fr",
-      "category": "pions",
+      "category": "strategie",
       "playUrl": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/JEUX/Quatre.html",
       "downloadUrl": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/JEUX/Quatre.html",
       "thumbUrl": ""
@@ -105,7 +105,7 @@
       "id": "pions-awale-fr",
       "title": "Awale",
       "lang": "fr",
-      "category": "pions",
+      "category": "strategie",
       "playUrl": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/JEUX/Awale.html",
       "downloadUrl": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/JEUX/Awale.html",
       "thumbUrl": ""
