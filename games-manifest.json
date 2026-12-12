@@ -2,17 +2,17 @@
   "version": "1.0",
   "updated": "2026-12-12",
   "categories": [
-    "hasard",
     "logique",
     "memoire",
-    "langues"
+    "langues",
+    "loterie"
   ],
   "games": [
     {
       "id": "hasard-loterie-fr",
       "title": "Loterie",
       "lang": "fr",
-      "category": "hasard",
+      "category": "loterie",
       "playUrl": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/JEUX/Loterie.html",
       "downloadUrl": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/JEUX/Loterie.html",
       "thumbUrl": ""
