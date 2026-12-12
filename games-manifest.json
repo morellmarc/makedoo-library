@@ -70,6 +70,15 @@
       "playUrl": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/JEUX/Pendu.html",
       "downloadUrl": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/JEUX/Pendu.html",
       "thumbUrl": ""
+    },
+    {
+      "id": "langues-quizz-fr",
+      "title": "Quizz",
+      "lang": "fr",
+      "category": "langues",
+      "playUrl": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/JEUX/Quiz.html",
+      "downloadUrl": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/JEUX/Quiz.html",
+      "thumbUrl": ""
     }
   ]
 }
