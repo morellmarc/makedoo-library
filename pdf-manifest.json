@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated": "2026-12-15",
+  "updated": "2026-12-21",
   "books": [
     {
       "id": "artificial-intelligence-de-l-id-e-l-application-fr",
@@ -958,6 +958,18 @@
       "author": "Marc Morell",
       "year": "2026",
       "description": "Dexter Gordon occupe dans l'histoire du jazz une place singulière. Il fut l'un des tout premiers saxophonistes ténor à traduire sur son instrument le langage du bebop inventé par Charlie Parker, Dizzy Gillespie et Bud Powell. Il en fut aussi l'un des survivants les plus durables. Sa carrière s'étend sur près d'un demi-siècle, des big bands de l'ère swing jusqu'aux grandes scènes internationales des années 1980, avec un passage par le cinéma qui lui valut une nomination aux Oscars. Entre ces deux extrémités, il connut la gloire précoce, la prison, l'oubli, l'exil européen et un retour triomphal aux États-Unis que peu de musiciens ont connu."
+    },
+    {
+      "id": "geopolitique-politique-aide-occidentale-a-l-ukraine-2022-2026-fr",
+      "title": "Aide Occidentale à l'Ukraine 2022-2026",
+      "lang": "fr",
+      "type": "livre",
+      "category": "geopolitique-politique",
+      "url": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/TEXTES/261221-Aide-USA-UE-Ukraine-2022-2026-marc-morell-couverture.pdf",
+      "author": "Marc Morell",
+      "year": "2026",
+      "description": "Depuis février 2022, la guerre en Ukraine a suscité une mobilisation financière, militaire et humanitaire occidentale d'une ampleur exceptionnelle. Mais derrière les milliards annoncés, quelle est la réalité des contributions de chaque pays ?",
+      "amazon": "https://www.amazon.fr/dp/B0HTKJYGQF"
     }
   ],
   "categories": [
