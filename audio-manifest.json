@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated": "2026-12-15",
+  "updated": "2026-12-22",
   "tracks": [
     {
       "id": "bibliography--mk",
@@ -204,6 +204,16 @@
       "type": "livre",
       "category": "geopolitique",
       "url": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/AUDIOS/261215-UE-Russie-postface.mp3?fbclid=IwdGRzaAWNmr5leHRuA2FlbQIxMQBwZG9mBXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH32CK4UDD5zGauSap-PHoRvaqnfcN7kKgj_PTPBXBhS0GH4zTrOGLjGGa-_A_aem_IURqSR8Y42MzgPzxU8f7rw",
+      "author": "Marc Morell",
+      "year": "2026"
+    },
+    {
+      "id": "geopolitique-la-croix-et-le-drapeau-fr",
+      "title": "La croix et le drapeau",
+      "lang": "fr",
+      "type": "livre",
+      "category": "geopolitique",
+      "url": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/AUDIOS/261222-La-Croix-et-le-Drapeau-version-audio.mp3",
       "author": "Marc Morell",
       "year": "2026"
     }
