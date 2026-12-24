@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "books": [
     {
       "id": "artificial-intelligence-de-l-id-e-l-application-fr",
@@ -992,6 +992,16 @@
       "author": "Mohamed Djaafar",
       "year": "2020",
       "description": "Quand le peuple algérien aura enfin aboli ce système qui l’oppresse depuis tant et tant d’années et congédié ses représentants jusqu’au dernier, chiyatines, beggarines, faux dévots et mouchards occasionnels compris, commencera alors pour lui la phase délicate de l’apprentissage de la liberté et de la construction d’une société nouvelle fondée sur la bonne gouvernance et le respect de toutes les consciences.../..."
+    },
+    {
+      "id": "geopolitique-politique-europe-facing-its-decline-fr",
+      "title": "Europe Facing Its Decline",
+      "lang": "fr",
+      "type": "livre",
+      "category": "geopolitique-politique",
+      "url": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/TEXTES/261224-Europe-Facing-Its-Decline-marc-morell-couverture.pdf",
+      "author": "Marc Morell",
+      "year": "2026"
     }
   ],
   "categories": [
