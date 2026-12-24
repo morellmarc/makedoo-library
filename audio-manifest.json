@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated": "2026-12-22",
+  "updated": "2026-12-24",
   "tracks": [
     {
       "id": "bibliography--mk",
@@ -214,6 +214,16 @@
       "type": "livre",
       "category": "geopolitique",
       "url": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/AUDIOS/261223-La-Croix-et-le-Drapeau-marc-morell-audio.mp3",
+      "author": "Marc Morell",
+      "year": "2026"
+    },
+    {
+      "id": "geopolitique-l-europe-face-a-son-destin-fr",
+      "title": "L'Europe face à son destin",
+      "lang": "fr",
+      "type": "livre",
+      "category": "geopolitique",
+      "url": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/AUDIOS/261208-l-europe-face-a-son-declin-marc-morell-audio.mp3",
       "author": "Marc Morell",
       "year": "2026"
     }
