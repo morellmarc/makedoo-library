@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "books": [
     {
       "id": "artificial-intelligence-de-l-id-e-l-application-fr",
@@ -1002,6 +1002,18 @@
       "url": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/TEXTES/261224-Europe-Facing-Its-Decline-marc-morell-couverture.pdf",
       "author": "Marc Morell",
       "year": "2026"
+    },
+    {
+      "id": "environnement-societes-la-route-du-rhum---1978-2026-fr",
+      "title": "La Route du Rhum - 1978-2026",
+      "lang": "fr",
+      "type": "livre",
+      "category": "environnement-societes",
+      "url": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/TEXTES/261224-Route-du-Rhum-1978-2026-couverture-marc-morell.pdf",
+      "author": "Marc Morell",
+      "year": "2026",
+      "description": "Cet ouvrage raconte les treize premières éditions, de 1978 à 2026. Le parti pris est celui de l'exhaustivité : pour chaque course, la flotte complète, les bateaux, les marins, le déroulé et le classement final. Treize éditions représentent plusieurs centaines de bateaux et de skippers ; l'ensemble est donc réparti en quatre parties. La première couvre les quatre éditions fondatrices : 1978, la course de la liberté et des 98 secondes ; 1982, le triomphe des multicoques ; 1986, l'année des géants et de la tempête ; 1990, la victoire de Florence Arthaud.../...",
+      "amazon": "https://www.amazon.fr/dp/B0HRF7JB1C"
     }
   ],
   "categories": [
