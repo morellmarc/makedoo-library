@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "books": [
     {
       "id": "artificial-intelligence-de-l-id-e-l-application-fr",
@@ -1003,6 +1003,17 @@
       "year": "2026",
       "description": "Cet ouvrage raconte les treize premières éditions, de 1978 à 2026. Le parti pris est celui de l'exhaustivité : pour chaque course, la flotte complète, les bateaux, les marins, le déroulé et le classement final. Treize éditions représentent plusieurs centaines de bateaux et de skippers ; l'ensemble est donc réparti en quatre parties. La première couvre les quatre éditions fondatrices : 1978, la course de la liberté et des 98 secondes ; 1982, le triomphe des multicoques ; 1986, l'année des géants et de la tempête ; 1990, la victoire de Florence Arthaud.../...",
       "amazon": "https://www.amazon.fr/dp/B0HRF7JB1C"
+    },
+    {
+      "id": "geopolitique-politique-gouverner-autrement-fr",
+      "title": "Gouverner autrement",
+      "lang": "fr",
+      "type": "livre",
+      "category": "geopolitique-politique",
+      "url": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/TEXTES/261226-Gouverner-autrement-2027-2032-couverture-marc-morell.pdf",
+      "author": "Marc Morell",
+      "year": "2026",
+      "description": "L'auteur propose une alliance nouvelle entre les citoyens, leurs représentants et les agents d'intelligence artificielle, dans le strict respect de la souveraineté démocratique.\nDiagnostic de la situation française, expériences internationales, réforme institutionnelle, scénarios financiers et calendrier de transformation pour le quinquennat 2027-2032 composent un projet soumis à l'épreuve de ses propres contradictions.\nAu-delà du redressement des finances publiques, l'ambition est de faire de la France une démocratie pionnière dans l'art de gouverner à l'ère de l'intelligence artificielle.\nGouverner autrement n'est plus une simple possibilité. C'est devenu une nécessité."
     }
   ],
   "categories": [
