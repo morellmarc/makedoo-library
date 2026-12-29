@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated": "2026-12-27",
+  "updated": "2026-12-29",
   "books": [
     {
       "id": "artificial-intelligence-de-l-id-e-l-application-fr",
@@ -1015,6 +1015,17 @@
       "year": "2026",
       "description": "L'auteur propose une alliance nouvelle entre les citoyens, leurs représentants et les agents d'intelligence artificielle, dans le strict respect de la souveraineté démocratique.\nDiagnostic de la situation française, expériences internationales, réforme institutionnelle, scénarios financiers et calendrier de transformation pour le quinquennat 2027-2032 composent un projet soumis à l'épreuve de ses propres contradictions.\nAu-delà du redressement des finances publiques, l'ambition est de faire de la France une démocratie pionnière dans l'art de gouverner à l'ère de l'intelligence artificielle.\nGouverner autrement n'est plus une simple possibilité. C'est devenu une nécessité.",
       "amazon": "https://www.amazon.com/gp/aw/d/B0HXXKZ12F"
+    },
+    {
+      "id": "geopolitique-politique-un-monde-de-partage---2050-fr",
+      "title": "Un monde de partage - 2050",
+      "lang": "fr",
+      "type": "livre",
+      "category": "geopolitique-politique",
+      "url": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/TEXTES/261229-Un_monde_de_partage_2050_avec_page_de_titre.pdf",
+      "author": "Marc Morell",
+      "year": "2026",
+      "description": "Marc Morell propose une réflexion ambitieuse sur l'organisation de nos sociétés, des États-nations jusqu'à la gouvernance mondiale. S'appuyant sur les enseignements de l'histoire, des expériences concrètes de coopération internationale et des scénarios économiques, il définit les fondements d'une civilisation du partage et explore les voies de sa construction.\nNi manifeste idéologique ni utopie technologique, cet essai invite à faire de l'intelligence artificielle non pas une finalité, mais un instrument au service de l'humanité.\nDans le prolongement de Gouverner Autrement, cet ouvrage porte à l'échelle mondiale une réflexion sur la civilisation que nous voulons transmettre aux générations futures."
     }
   ],
   "categories": [
