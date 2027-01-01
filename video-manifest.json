@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated": "2026-11-22",
+  "updated": "2027-01-01",
   "categories": [
     "biography",
     "makedoo"
@@ -33,6 +33,13 @@
       "lang": "fr",
       "category": "makedoo",
       "url": "https://youtube.com/shorts/UzVknGuL52E?si=xJCCEeeGX_-tjFG2"
+    },
+    {
+      "id": "biography-jaen-gau---valras-1968-fr",
+      "title": "Jaen Gau - Valras 1968",
+      "lang": "fr",
+      "category": "biography",
+      "url": "https://filedn.eu/l42SBo4Ys5t4NBu6SpvlzV4/MAKEDOO/VIDEOS/1968-Jean-Gau-Valras.mp4"
     }
   ]
 }
